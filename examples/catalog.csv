@@ -1,0 +1,4 @@
+sku,name,price,cost,reference_price
+DESK-LAMP,Desk lamp,19.95,12,19.95
+MUG,Ceramic mug,0.75,4,7.50
+MUG,,0,,7.50

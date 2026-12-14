@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opencommerce-toolkit"
+version = "1.0.0"
+description = "Local sales reporting and catalog validation for online merchants"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["openpyxl>=3.1,<4", "defusedxml>=0.7,<1"]
+
+[project.scripts]
+opencommerce = "opencommerce.cli:main"
+
+[tool.setuptools]
+packages = ["opencommerce"]

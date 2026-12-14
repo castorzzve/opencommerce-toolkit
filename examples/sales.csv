@@ -1,0 +1,4 @@
+date,order_id,sku,quantity,unit_price
+2026-01-03,DEMO-1,DESK-LAMP,2,19.95
+2026-01-03,DEMO-1,MUG,1,7.50
+2026-02-01,DEMO-2,DESK-LAMP,-1,19.95
